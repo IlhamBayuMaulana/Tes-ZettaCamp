@@ -1,0 +1,20 @@
+const sentences = [
+  'Mauris ultricies sed sapien eget malesuada. Suspendisse et aliquet odio, id ultrices erat. Praesent vehicula erat nulla. Aliquam a lorem urna. Donec.',
+  'Duis at tellus et ex bibendum pellentesque sed in nibh. Sed aliquet, diam id mollis facilisis, massa metus accumsan elit, at mattis magna.',
+  'Sed non nibh quam. Pellentesque eget ultrices diam. Aliquam diam justo, consectetur ac dui lobortis, vestibulum bibendum lorem. Sed porta pulvinar.',
+];
+
+function result(sentences) {
+    let hasil = []
+    sentences.forEach(element => {
+            let a = element.split(' ')
+            a.forEach(element2 => {
+                if (hasil.indexOf(element2) == -1){
+                    hasil.push(element2)
+                }
+            });
+    });
+    return hasil
+}
+
+console.log(result(sentences));
